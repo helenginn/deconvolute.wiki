@@ -3,3 +3,5 @@ The software package _deconvolute_ is crystallographic software written and rele
 The [[deconvolute installation]] instructions will install deconvolute (C++), a specialised version of GAP, fsmelt and map_to_sf (Fortran) and a version of the cmtzlib (C).
 
 The [[deconvolute example]] explains the input files required and provides a test case to show the user how the program works.
+
+A [[deconvolute reference| reference for all commands]] provides all available commands and their explanations.
