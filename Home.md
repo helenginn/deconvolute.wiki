@@ -4,4 +4,4 @@ The [[deconvolute installation]] instructions will install deconvolute (C++), a 
 
 The [[deconvolute example]] explains the input files required and provides a test case to show the user how the program works.
 
-A [[deconvolute reference| reference for all commands]] provides all available commands and their explanations.
+A [[reference for all commands|deconvolute reference]] provides all available commands and their explanations.
