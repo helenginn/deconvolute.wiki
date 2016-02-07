@@ -26,4 +26,13 @@ make
 make install
 </pre>
 
-Ensure that the directory containing the executable is on your <code>$PATH</code> environment variable.
+Ensure that the directory containing the executable is on your <code>$PATH</code> environment variable. Check the program runs with this output:
+
+<pre>
+$ deconvolute 
+********************
+* DECONVOLUTE V1.0 *
+********************
+
+arguments: -i <input_script>
+</pre>
