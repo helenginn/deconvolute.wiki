@@ -24,7 +24,7 @@ make
 make install
 </pre>
 
-Configure the CCP4 library such that it is capable of accessing its symmetry information library. On bash:
+Configure the CCP4 library such that it is capable of accessing its symmetry information library. You may wish to put this in your .bashrc, .tcshrc or .cshrc file in your home directory so you do not need to run this on every new shell instance. On bash:
 
 <pre>
 export SYMINFO="/path/to/deconvolute/libccp4/data/syminfo.lib"
