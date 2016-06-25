@@ -24,6 +24,18 @@ make
 make install
 </pre>
 
+Configure the CCP4 library such that it is capable of accessing its symmetry information library. On bash:
+
+<pre>
+export SYMINFO="/path/to/deconvolute/libccp4/data/syminfo.lib"
+</pre>
+
+On csh/tcsh:
+
+<pre>
+setenv SYMINFO /path/to/deconvolute/libccp4/data/syminfo.lib
+</pre>
+
 Ensure that the directory containing the executable is on your <code>$PATH</code> environment variable. Check the program runs with this output:
 
 <pre>
